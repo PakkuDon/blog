@@ -8,7 +8,7 @@ tags:
   - melbourne
 ---
 
-_Last updated: December 5, 2026_
+_Last updated: December 6, 2026_
 
 Restaurants listed in alphabetical order
 
@@ -86,6 +86,19 @@ https://www.leyeahllow.com.au/
 - Cherrywood - Cake. Cherry, Christmas spice, chocolate
 - Christmas Garden - Cake. Matcha, raspberry
 - Christmas Berry - Cake. Mixed berries, vanilla
+
+## LeTAO
+https://letaoaustralia.com/
+
+- Père Noël - Strawberry cheesecake
+- Rennes Chocolat - Cheesecake. Chocolate, caramel
+
+## Lulu and me cheesecakes
+https://lulu-me-cheesecakes.square.site/
+
+- Roly Poly Summer Trifle Log - Vanilla, mango, passionfruit
+- Spiced Cherry, Almond Frangipane And Chocolate Pudding
+- Christmas Plum Tart - Plum, boysenberry
 
 ## Lune
 https://www.lunecroissanterie.com/
