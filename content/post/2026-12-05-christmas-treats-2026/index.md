@@ -8,7 +8,7 @@ tags:
   - melbourne
 ---
 
-_Last updated: December 6, 2026_
+_Last updated: December 20, 2026_
 
 Restaurants listed in alphabetical order
 
@@ -132,9 +132,12 @@ https://www.miilkcakestudio.com/
 https://www.piccolinagelateria.com.au/
 
 - IL Cappello Rosso - Ice cream cake. Milk chocolate, vanilla, raspberry
-- Rocky Road Gelato - Milk chocolate, raspberry, marshmallow
-- Fruit Mince Pie Gelato - Fior di latte, fruit mince
-- Gingerbread and Caramel Gelato - Dulce de leche, gingerbread
+- Rocky Road Gelato - Milk chocolate, raspberry, marshmallow (November 25 - December 8)
+- Fruit Mince Pie Gelato - Fior di latte, fruit mince (November 25 - December 8)
+- Gingerbread and Caramel Gelato - Dulce de leche, gingerbread (November 25 - December 8)
+- Christmas Pudding Gelato (December 9 - 22)
+- Tiramisu Gelato - Mascarpone, coffee (December 9 - 22)
+- Panettone Gelato (December 9 - 22)
 
 ## Pidapipo
 https://pidapipo.com/
